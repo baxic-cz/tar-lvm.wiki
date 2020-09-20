@@ -4,4 +4,4 @@ The Tar-LVM suite is a set of Bash scripts that facilitates backing up Linux ope
 
 It is available for download and fully documented at author's homepage. See:
 
-[https://baxic.org/index.php/wikipedia/article/linux/backup/system-backup/tar-lvm/](https://baxic.orgindex.php/wikipedia/article/linux/backup/system-backup/tar-lvm/)
+[https://baxic.org/index.php/wikipedia/article/linux/backup/system-backup/tar-lvm/](https://baxic.org/index.php/wikipedia/article/linux/backup/system-backup/tar-lvm/)
